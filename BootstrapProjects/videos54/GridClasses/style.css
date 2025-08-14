@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(202, 233, 233);    
+}
+.container{
+    /* border: 5px solid black; */
+}
+
+.row{
+    /* border: 2px solid green; */
+}
+.col,.col-1, .col-2, .col-3, .col-4,.col-5,.col-6 ,.col-7 ,.col-8 ,.col-9 ,.col-10 ,.col-11 ,.col-12{
+    /* border: 1px solid gray */
+}
+
+#row1{
+    background-color: cadetblue;
+    padding: 10px 0px 10px 10px;
+}
+#row2{
+    background-color: rgb(170, 241, 88);
+    /* display: inline-block; */
+}
+#row3{
+    background-color: rgb(233, 138, 195);
+}
+#row4{
+    background-color: rgb(93, 235, 140);
+    
+}
+#row5{
+    background-color: coral;
+}
+#row2 ul li{
+    list-style-type: none;
+    display: inline-block;
+    /* justify-content: end; */
+    /* text-decoration:none; */
+    padding: 3px 10px;
+}
+
+#row4 ul li{
+    list-style-type: none;
+}

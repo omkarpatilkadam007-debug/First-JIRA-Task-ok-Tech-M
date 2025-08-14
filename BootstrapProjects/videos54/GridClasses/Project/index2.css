@@ -1,0 +1,87 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.section{
+    color:#eb4d4b;
+    margin-top: 20px;
+}
+#header{
+    background-color: #535c68;
+    position: sticky;
+    top: 0px;
+}
+
+.menu li{
+    display:inline-block;
+    list-style-type: none;
+    margin: 15px;
+}
+.menu li a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    
+
+      
+}
+.menu li a:hover{
+    color:brown;
+    background:#474849 ;
+}
+.banner{
+    background-image: url(/GridClasses/Project/images/background5-banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0px;
+}
+.banner h1{
+    
+}
+.banner p{
+    color: white;
+    margin-top: 10px;
+}
+.logo{
+    color:#eb4d4b;
+    font-size: 70px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    
+}
+.heading{
+    text-align: center;
+    margin:40px auto;
+}
+
+#scientist{
+    margin-top: 20px;
+}
+
+#scientist img{
+    border-radius: 5%;
+    height: 70%;
+    width: auto;
+    object-fit: cover;
+}
+
+#footer {
+    background-color: #535c68;
+    
+    
+}
+#footer h2 {
+    text-align: center;
+    font-size:xx-large;
+    font-weight: 900;
+    color: #eb4d4b;    
+}
+
+#footer h3{
+    margin:20px auto;
+    color: white;
+    font-size: large;
+    font-weight: 800;
+}
